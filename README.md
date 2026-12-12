@@ -23,6 +23,6 @@ C++ · Python · Rust · TypeScript · WebAssembly · FastAPI · PostgreSQL · R
 
 ### Contact
 
-[Portfolio](https://prosperokah.vercel.app) · [LinkedIn](https://www.linkedin.com/in/prosper-okah-150672372) · [LeetCode](https://leetcode.com/u/damillz)
+[Portfolio](https://prosperokah.vercel.app) · [LinkedIn](https://www.linkedin.com/in/prosperokah) · [LeetCode](https://leetcode.com/u/Dami99-b)
 
 Looking for software engineering and quant developer internships for 2027.
